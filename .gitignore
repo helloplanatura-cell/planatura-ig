@@ -1,0 +1,6 @@
+# Publiczne repo: tylko obrazy postów
+*
+!*/
+!Paczka_*/*/*.jpg
+!.gitignore
+!README.md
